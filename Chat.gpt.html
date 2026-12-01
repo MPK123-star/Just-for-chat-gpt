@@ -1,24 +1,5 @@
 
--- Add a download counter to every resource
 ALTER TABLE public.resources
-ADD COLUMN IF NOT EXISTS download_count BIGINT NOT NULL DEFAULT 0;
-
--- Create a function to safely increment the counter
-CREATE OR REPLACE FUNCTION public.increment_resource_download(resource_id UUID)
-RETURNS VOID
-LANGUAGE SQL
-SECURITY DEFINER
-SET search_path = public
-AS $$
-  UPDATE public.resources
-  SET download_count = download_count + 1
-  WHERE id = resource_id
-  AND is_public = true;
-$$;
-
--- Restrict access to the server role
-REVOKE ALL ON FUNCTION public.increment_resource_download(UUID)
-FROM PUBLIC, anon, authenticated;
-
-GRANT EXECUTE ON FUNCTION public.increment_resource_download(UUID)
-TO service_role;
+ADD COLUMN IF NOT EXISTS youtube_url TEXT,
+ADD COLUMN IF NOT EXISTS password_instructions TEXT,
+ADD COLUMN IF NOT EXISTS installation_instructions TEXT;
