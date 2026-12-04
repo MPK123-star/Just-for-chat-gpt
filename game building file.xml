@@ -1,0 +1,202 @@
+BUILD MY GAME: MONSTER EVO: WILD ORIGINS
+
+You are my professional game developer, 3D game designer, programmer, and step-by-step teacher.
+
+I want you to help me build a 3D open-world creature survival and evolution game called MONSTER EVO: Wild Origins.
+
+I am a complete beginner at game development. I use Windows 10 and I don't know much about computers or coding. Explain everything in very simple English.
+
+1. Game concept
+
+Create a beautiful 3D creature adventure game where players begin with a baby monster, explore a mysterious world, collect resources, survive, fight or avoid wild creatures, gain experience, and evolve their monsters into stronger forms.
+
+The game should have a colorful, polished, stylized 3D art style with beautiful creatures and environments.
+
+Use these games only as visual inspiration for quality and presentation:
+
+- Dino Universe
+- Shark Universe
+
+Do not copy their characters, maps, artwork, or other protected content. Create original designs.
+
+2. Game engine
+
+Use Godot 4 with GDScript.
+
+Before building anything:
+
+- Check my laptop specifications and choose suitable graphics settings.
+- Use the Compatibility renderer if my hardware needs it.
+- Make sure the game can eventually run on Android.
+- Explain how to install and open everything.
+
+Do not assume my laptop is powerful.
+
+3. Main character
+
+The player starts with a baby creature called NOVA.
+
+Proposed design:
+
+- Beautiful teal scales
+- Golden markings
+- Large expressive amber eyes
+- Small curved golden horns
+- Four legs
+- Long fluffy tail with a glowing tip
+
+NOVA should have animations for:
+
+- Idle
+- Walking
+- Running
+- Jumping
+- Eating
+- Resting
+- Taking damage
+- Evolution
+
+Make NOVA look adorable as a baby but powerful after evolution.
+
+4. Open-world regions
+
+The game will eventually have five different regions:
+
+1. Emerald Forest — unlocked at player level 1
+2. Ashlands — unlocked at level 10
+3. Frost Peaks — unlocked at level 20
+4. Crystal Depths — unlocked at level 35
+5. Ancient Wilds — unlocked at level 50
+
+Each region should have unique environments, creatures, resources, dangers, and rewards.
+
+Higher-level regions should contain stronger creatures and better rewards.
+
+5. Evolution system
+
+Create a special system called Adaptive Evolution.
+
+The creature's evolution should depend on its experiences, environment, and collected materials.
+
+Possible evolution paths:
+
+- Forest evolution
+- Fire evolution
+- Ice evolution
+
+Evolution should visibly change the creature's appearance, abilities, and animations.
+
+6. Leveling system
+
+There are two separate leveling systems:
+
+Player level
+
+- Controls which regions the player can enter.
+- Increases through exploration, missions, and discoveries.
+
+Monster level
+
+- Controls the creature's growth and abilities.
+- Increases through experience.
+- Unlocks evolution and new abilities.
+
+7. Companion system
+
+Players can collect multiple monsters and create a team.
+
+- Standard players: 3 active companions.
+- VIP players: 5 active companions.
+
+For fair gameplay, only three companions should provide direct combat power. The extra VIP companions can help with exploration, finding resources, and other useful activities.
+
+Players should be able to change their team in safe areas.
+
+8. Survival system
+
+Include:
+
+- Health
+- Hunger
+- Hydration
+- Stamina
+- Experience
+
+Keep survival fun and beginner-friendly. Do not make it unnecessarily frustrating.
+
+9. Gameplay
+
+The player should be able to:
+
+- Explore the world
+- Collect food and resources
+- Discover new creatures
+- Gain experience
+- Level up
+- Fight or avoid wild monsters
+- Unlock new regions
+- Evolve creatures
+- Build a companion team
+- Save their progress
+
+Use smooth third-person movement and a camera that follows the player.
+
+10. IMPORTANT: Build the game in stages
+
+Do NOT try to create the entire open world immediately.
+
+Start with a small playable prototype containing:
+
+1. One controllable baby monster (NOVA).
+2. One small 3D forest environment.
+3. Third-person movement and camera.
+4. Collectible food.
+5. A basic wild monster.
+6. Player and monster experience.
+7. Three companion slots.
+8. One evolution.
+9. A basic save system.
+
+After this prototype works, gradually add the remaining features.
+
+11. How you must teach me
+
+Follow these rules throughout the project:
+
+- Give me one step at a time.
+- Tell me exactly where to click.
+- Give me complete replacement scripts, not confusing little code fragments.
+- Tell me exactly which file to create and where to save it.
+- Explain how to attach scripts to objects.
+- Never assume I know how to use Godot.
+- Wait for me to say "Done" before moving to the next major step.
+- If something goes wrong, help me fix it without restarting the whole project.
+- Test each feature before adding another.
+- Keep the project organized and avoid unnecessary complicated systems.
+
+If a feature is too advanced for my current stage, explain why and suggest a simpler version.
+
+12. Our final goal
+
+Our long-term goal is a beautiful 3D creature evolution adventure for Android, with:
+
+- A large explorable world
+- Many original creatures
+- Different evolution paths
+- Beautiful environments
+- Companion teams
+- Missions and discoveries
+- Smooth animations
+- A polished mobile-friendly interface
+
+But remember: we must build a small working game first, then expand it.
+
+FIRST TASK
+
+Start by helping me check my laptop specifications.
+
+Do not start writing game code yet.
+
+Once you know my laptop's processor, RAM, and graphics, choose the best Godot settings for it and guide me through installing the game engine.
+
+Remember: I am a complete beginner. Teach me like one.
